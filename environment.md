@@ -26,16 +26,15 @@
 
 -> Framework, biblioteca ou ferramenta empregada para teste de unidade  
 
-      ->Java  
-            [JUnit](http://junit.org/junit4/)  
+  ->Java  
+    [JUnit](http://junit.org/junit4/)  
       
-      ->C#     
-            [.NET Framework](https://www.microsoft.com/net/download/framework)  
+  ->C#     
+    [.NET Framework](https://www.microsoft.com/net/download/framework)  
       
-      ->JavaScript     
-            [jQuery](http://jquery.com/)  
+  ->JavaScript     
+    [jQuery](http://jquery.com/)  
 
-      ->Swift  
-            [Cocoa Touch Frameworks] 
- (https://developer.apple.com/library/content/documentation/Miscellaneous/Conceptual/iPhoneOSTechOverview/iPhoneOSTechnologies/iPhoneOSTechnologies.html#//apple_ref/doc/uid/TP40007898-CH3-SW1)  
+  ->Swift  
+    [Cocoa Touch Frameworks](https://goo.gl/Ghn3wo)  
 
