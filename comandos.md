@@ -33,7 +33,7 @@ um dado diretório
 
 - Qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?
 
-  git diff
+  tail <filename>
 
 
 
