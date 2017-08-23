@@ -1,19 +1,19 @@
-- Exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas
+- Exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas  
 
-  cat -n
+  cat -n filename.type  
 
-- Apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas
+- Apresentar os nomes dos arquivos com a extensão .java, contidos em determinado diretório, em ordem decrescente do número de linhas  
 
-  file .java
+  find . -type f -name "*.java"  
 
 - Assumindo que todos os arquivos de teste possuem o sufixo Test.java, contar quantos desses arquivos estão presentes em 
-um dado diretório
+um dado diretório    
 
-  locate Test.java
+  ls -d Test.java | wc -l  
 
-- Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main
+- Listar todos os arquivos com a extensão .java que possuem a sequência de caracteres main  
 
-  file .java locate main
+  ls -d main.java | wc -l  
  
 - Qual a função do comando history?
 
