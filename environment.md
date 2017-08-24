@@ -20,21 +20,38 @@
      [AppCode](https://www.jetbrains.com/objc/)  
      [Xcode](https://developer.apple.com/xcode/)  
 
--Ambientes Integrados de Desenvolvimento Oferecidos Como Serviços na Web  
+Ambientes Integrados de Desenvolvimento Oferecidos Como Serviços na Web  
      
-  ->[Cloud9](https://c9.io/)  
+     [Cloud9](https://c9.io/)  
 
--> Framework, biblioteca ou ferramenta empregada para teste de unidade  
+Framework, biblioteca ou ferramenta empregada para teste de unidade  
 
-  ->Java  
-    [JUnit](http://junit.org/junit4/)  
+  Java  
+     [JUnit](http://junit.org/junit4/)  
       
-  ->C#     
-    [.NET Framework](https://www.microsoft.com/net/download/framework)  
+  C#     
+     [.NET Framework](https://www.microsoft.com/net/download/framework)  
       
-  ->JavaScript     
-    [jQuery](http://jquery.com/)  
+  JavaScript     
+     [jQuery](http://jquery.com/)  
 
-  ->Swift  
-    [Cocoa Touch Frameworks](https://goo.gl/Ghn3wo)  
+  Swift  
+     [Cocoa Touch Frameworks](https://goo.gl/Ghn3wo)  
+
+Ferramenta para gerenciamento de pacotes (Package Managers)  
+
+  Java  
+     [Maven](http://maven.apache.org/)  
+
+  C#    
+     [NuGet](https://www.nuget.org/)  
+
+  JavaScript
+     [Bower](https://bower.io/)  
+
+  Swift  
+     [Swift Package Manager](https://swift.org/package-manager/#conceptual-overview)
+
+
+
 
