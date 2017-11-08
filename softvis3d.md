@@ -10,3 +10,17 @@ Atividades supervisionadas (1 hora): instale a ferramenta e faça uso sobre um s
 
 O SoftVis3D é uma ferramenta para visualização 3D de estruturas de software e métricas que podem ser integradas no processo de desenvolvimento de software usando o SonarQube.
 O SoftVis3D também permite dar ao seu software uma forma, criada a partir das fontes do seu projeto. Também é possível comunicar-se sobre a estrutura usando a visualização, desde o desenvolvedor até o gerenciamento. Também é possível ver os hotspots de maneira mais rápida e confiável que antes.
+
+A ferramenta foi usada para analisar a si mesma em softvis3d origin/100_di_InversifyJS e o resultado pode ser observado nas capturas de tela a seguir:
+
+![1](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/1.jpg)
+
+![2](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/2.jpg)
+
+![3](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/3.jpg)
+
+![4](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/4.jpg)
+
+![5](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/5.jpg)
+
+![6](https://github.com/AffonsoGiesel/ls2017/blob/master/Capturas%20SoftVis3D/6.jpg)
